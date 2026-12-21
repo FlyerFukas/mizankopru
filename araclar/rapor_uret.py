@@ -149,7 +149,7 @@ def main():
     <div class="kutu">
       <b>Hazırlayan:</b> Furkan Akduman<br>
       <b>Tarih:</b> {datetime.now().strftime("%d.%m.%Y")}<br>
-      <b>Depo:</b> github.com/FlyerFukas/mizankopru<br>
+      <b>Depo:</b> github.com/FlyerFukas/trial-balance-bridge<br>
       <b>Lisans:</b> PolyForm Noncommercial 1.0.0 + ticari lisans<br>
       <b>Yapay zekâ ortağı:</b> Claude (claude-opus-5)
     </div>

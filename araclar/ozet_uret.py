@@ -364,7 +364,7 @@ karşılığı ayrılmamış olabilir); asit-test oranı eşiğin altında, cari
 <b>denetlenmemiştir</b>; bulgu çıkmaması risk yok anlamına gelmez. İlgili
 dosyalar yüklendiğinde otomatik devreye girerler.</p>
 
-<p class="dip">MizanKöprü · github.com/FlyerFukas/mizankopru · Kaynağı açık,
+<p class="dip">MizanKöprü · github.com/FlyerFukas/trial-balance-bridge · Kaynağı açık,
 ticari kullanım ayrı lisans gerektirir (PolyForm Noncommercial 1.0.0 +
 ticari lisans, bkz. COMMERCIAL.md) · Bu belge
 <code>py araclar/ozet_uret.py</code> ile üretilmiştir; içindeki her rakam

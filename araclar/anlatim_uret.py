@@ -160,7 +160,7 @@ def main():
     <div class="kutu">
       <b>Hazırlayan:</b> Furkan Akduman<br>
       <b>Tarih:</b> {datetime.now().strftime("%d.%m.%Y")}<br>
-      <b>Depo:</b> github.com/FlyerFukas/mizankopru<br>
+      <b>Depo:</b> github.com/FlyerFukas/trial-balance-bridge<br>
       <b>Lisans:</b> Ticari olmayan kullanım ücretsiz, işletme kullanımı lisanslı
     </div></div>''')
 

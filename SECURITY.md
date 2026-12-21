@@ -11,7 +11,7 @@ Bir güvenlik açığı bulduysanız **herkese açık issue açmayın.**
 
 GitHub üzerinden özel bildirim kullanın:
 **Security → Report a vulnerability**
-(`https://github.com/FlyerFukas/mizankopru/security/advisories/new`)
+(`https://github.com/FlyerFukas/trial-balance-bridge/security/advisories/new`)
 
 Bildiriminizde şunlar yardımcı olur: etkilenen dosya ve sürüm, yeniden üretme
 adımları, gözlemlenen ve beklenen davranış, etkinin kapsamı. Yanıt süresi

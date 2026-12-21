@@ -78,7 +78,7 @@ Ticari lisans, satın alma, özelleştirme ya da "bu kullanım ticari mi?" sorus
 için:
 
 - **GitHub:** [github.com/FlyerFukas](https://github.com/FlyerFukas), depoda
-  bir [issue](https://github.com/FlyerFukas/mizankopru/issues) açabilirsiniz
+  bir [issue](https://github.com/FlyerFukas/trial-balance-bridge/issues) açabilirsiniz
   (gizli konular için doğrudan mesaj tercih edin)
 
 Yazarken şunları belirtirseniz süreç hızlanır:

@@ -34,8 +34,8 @@ The local manager says the budget was met. Head office says it was missed. Mizan
 ## Try the demo
 
 ```bash
-git clone https://github.com/FlyerFukas/mizankopru.git
-cd mizankopru
+git clone https://github.com/FlyerFukas/trial-balance-bridge.git
+cd trial-balance-bridge
 pip install pandas numpy openpyxl xlsxwriter pyyaml xlrd anthropic
 cp yapilandirma/sirketler.ornek.yaml yapilandirma/sirketler.yaml
 python src/boru.py --veri-uret --zeka-kapali

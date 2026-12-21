@@ -1,7 +1,7 @@
 # MizanKöprü
 
 <p align="center">
-  <img src=".github/kapak.png" alt="Closing dashboard of a synthetic group: revenue bridge from budget to actual" width="100%">
+  <img src=".github/kapak.gif" alt="Budget 77.0 million euro to actual 71.0, step by step: price, mix, volume and FX. Synthetic data" width="100%">
 </p>
 
 <p align="center"><b>Closes the month for a group of companies: reads messy trial balances, converts currencies, runs 24 controls and explains the budget gap.</b></p>

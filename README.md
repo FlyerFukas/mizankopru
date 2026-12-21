@@ -13,7 +13,7 @@
 </p>
 
 <p align="center">
-  <a href="#try-the-demo">Try the demo</a> · <a href="#the-question-it-answers">The question it answers</a> · <a href="#how-it-works">How it works</a> · <a href="https://furkanakduman.vercel.app/demo/mizankopru/index.html">Live demo</a> · <a href="README.tr.md">Türkçe</a>
+  <a href="#try-the-demo">Try the demo</a> · <a href="#the-question-it-answers">The question it answers</a> · <a href="#how-it-works">How it works</a> · <a href="https://flyerfukas.github.io/demo/mizankopru/index.html">Live demo</a> · <a href="README.tr.md">Türkçe</a>
 </p>
 
 

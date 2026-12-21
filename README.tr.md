@@ -1,5 +1,9 @@
 # MizanKöprü
 
+<p align="center">
+  <img src=".github/kapak.gif" alt="Bütçedeki 77,0 milyon avrodan gerçekleşen 71,0 milyona adım adım: fiyat, karma, hacim ve kur. Sentetik veri" width="100%">
+</p>
+
 [English](README.md)
 
 **Çok şirketli, çok para birimli ay sonu konsolidasyon ve iç kontrol motoru.**
